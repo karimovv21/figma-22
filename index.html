@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="main.css">
+  </head>
+  <body>
+    <nav class="flex items-center justify-between px-[135px] py-[47px]">
+      <h1 class="text-[24px] font-bold">Exclusive</h1>
+      <div class="flex items-center gap-[48px]">
+        <a class="text-[16px] font-normal" href="#">Home</a>
+        <a class="text-[16px] font-normal" href="#">Contact</a>
+        <a class="text-[16px] font-normal" href="#">About</a>
+        <a class="text-[16px] font-normal" href="#">Sign Up</a>
+      </div>
+      <div class="flex items-center gap-[24px]">
+        <div class="flex items-center">
+          <input class="w-[243px] h-[38px] bg-[#F5F5F5] rounded-[4px] px-[20px] text-[12px] pr-[12px]" type="search" placeholder="What are you looking for?" />
+          <span class="absolute ml-[210px]">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M20 20L16.2223 16.2156M18.3158 11.1579C18.3158 13.0563 17.5617 14.8769 16.2193 16.2193C14.8769 17.5617 13.0563 18.3158 11.1579 18.3158C9.2595 18.3158 7.43886 17.5617 6.0965 16.2193C4.75413 14.8769 4 13.0563 4 11.1579C4 9.2595 4.75413 7.43886 6.0965 6.0965C7.43886 4.75413 9.2595 4 11.1579 4C13.0563 4 14.8769 4.75413 16.2193 6.0965C17.5617 7.43886 18.3158 9.2595 18.3158 11.1579V11.1579Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+        </div>
+        <div class="flex items-center gap-[16px]">
+          <span>
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M11 7C8.239 7 6 9.216 6 11.95C6 14.157 6.875 19.395 15.488 24.69C15.6423 24.7839 15.8194 24.8335 16 24.8335C16.1806 24.8335 16.3577 24.7839 16.512 24.69C25.125 19.395 26 14.157 26 11.95C26 9.216 23.761 7 21 7C18.239 7 16 10 16 10C16 10 13.761 7 11 7Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span>
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M11 27C11.5523 27 12 26.5523 12 26C12 25.4477 11.5523 25 11 25C10.4477 25 10 25.4477 10 26C10 26.5523 10.4477 27 11 27Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M25 27C25.5523 27 26 26.5523 26 26C26 25.4477 25.5523 25 25 25C24.4477 25 24 25.4477 24 26C24 26.5523 24.4477 27 25 27Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M3 5H7L10 22H26"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M10 16.6667H25.59C25.7056 16.6667 25.8177 16.6267 25.9072 16.5535C25.9966 16.4802 26.0579 16.3782 26.0806 16.2648L27.8806 7.26479C27.8951 7.19222 27.8934 7.11733 27.8755 7.04552C27.8575 6.97371 27.8239 6.90678 27.7769 6.84956C27.73 6.79234 27.6709 6.74625 27.604 6.71462C27.5371 6.68299 27.464 6.66661 27.39 6.66666H8"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+        </div>
+      </div>
+    </nav>
+
+    <hr>
+
+    <header class="px-[135px]">
+        <div class="flex items-center justify-center gap-[180px] mt-[50px]">
+            <div class="overflow-y-scroll h-[384px] flex flex-col gap-[16px] " id="categories"></div>
+            <img src="./images/up.svg" alt="">
+        </div>
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Today’s</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Flash Sales</h1>
+                    <div class="flex items-center gap-[17px]">
+                        <div class="flex flex-col gap-[4px]">
+                            <h2 class="text-start text-[12px] font-medium">Days</h2>
+                            <h1 class="text-start text-[32px] font-bold">03</h1>
+                        </div>
+                        <span>
+                            <svg width="4" height="16" viewBox="0 0 4 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="2" cy="2" r="2" fill="#E07575"/>
+<circle cx="2" cy="14" r="2" fill="#E07575"/>
+</svg>
+
+                        </span>
+                        <div class="flex flex-col gap-[4px]">
+                            <h2 class="text-start text-[12px] font-medium">Hours</h2>
+                            <h1 class="text-start text-[32px] font-bold">23</h1>
+                        </div>
+                        <span>
+                            <svg width="4" height="16" viewBox="0 0 4 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="2" cy="2" r="2" fill="#E07575"/>
+<circle cx="2" cy="14" r="2" fill="#E07575"/>
+</svg>
+
+                        </span>
+                        <div class="flex flex-col gap-[4px]">
+                            <h2 class="text-start text-[12px] font-medium">Minutes</h2>
+                            <h1 class="text-start text-[32px] font-bold">19</h1>
+                        </div>
+                        <span>
+                            <svg width="4" height="16" viewBox="0 0 4 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="2" cy="2" r="2" fill="#E07575"/>
+<circle cx="2" cy="14" r="2" fill="#E07575"/>
+</svg>
+                        </span>
+                        <div class="flex flex-col gap-[4px]">
+                            <h2 class="text-start text-[12px] font-medium">Seconds</h2>
+                            <h1 class="text-start text-[32px] font-bold">56</h1>
+                        </div>
+                    </div>
+                </div>
+                <span>
+                    <svg width="100" height="46" viewBox="0 0 100 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="23" cy="23" r="23" fill="#F5F5F5"/>
+<path d="M22 16L15 23L22 30M15 23H31" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="77" cy="23" r="23" fill="#F5F5F5"/>
+<path d="M68.5 23H85M85 23L78 16M85 23L78 30" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                </span>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="products"></div>
+
+        <div class="flex items-center justify-center">
+            <a href="tailwind-2.html">
+                <button class="w-[234px] h-[56px] bg-[#DB4444] text-white rounded-[4px] text-[16px] font-medium mt-[50px]">View All Products</button>
+            </a>
+        </div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Categories</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">beauty</h1>
+                </div>
+                <span>
+                    <svg width="100" height="46" viewBox="0 0 100 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="23" cy="23" r="23" fill="#F5F5F5"/>
+<path d="M22 16L15 23L22 30M15 23H31" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="77" cy="23" r="23" fill="#F5F5F5"/>
+<path d="M68.5 23H85M85 23L78 16M85 23L78 30" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                </span>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="beauty"></div>
+
+        <hr class="mt-[50px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">This Month</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Fragrances</h1>
+                </div>
+                <button class="w-[159px] h-[46px] text-[#ffffff] text-[16px] bg-[#DB4444] font-semibold">View All</button>
+            </div>
+        </div>
+        <div class="grid items-center justify-center gap-[30px] mt-[50px] grid-cols-5"  id="fragrances"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Our Products</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Groceries</h1>
+                </div>
+                <span>
+                    <svg width="100" height="46" viewBox="0 0 100 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="23" cy="23" r="23" fill="#F5F5F5"/>
+<path d="M22 16L15 23L22 30M15 23H31" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="77" cy="23" r="23" fill="#F5F5F5"/>
+<path d="M68.5 23H85M85 23L78 16M85 23L78 30" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                </span>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="groceries"></div>
+
+        <div class="flex items-center justify-center">
+            <button class="w-[234px] h-[56px] bg-[#DB4444] text-white rounded-[4px] text-[16px] font-medium mt-[50px]">View All Products</button>
+        </div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Featured</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">home-decoration</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="home"></div>
+        
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Kitchen</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Kitchen-Accessories</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="kitchen"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Laptops</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Laptops</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="laptops"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Mens-shirts</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Mens-shirts</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="mens"></div>
+        
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Mens-Shoes</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Mens-Shoes</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="shoes"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Mens-Watches</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Mens-Watchs</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="watches"></div>
+        <hr class="mt-[40px]">
+    </header>
+
+    <section class="px-[135px]">
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Mobile-Accessories</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Mobile-Accessories</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="mobile"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Motorcycle</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Motorcycle</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="motorcycle"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Skin-Care</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Skin-Care</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="skin"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Smartphones</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Smartphones</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="smartphones"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Sports-Accessories</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Sports-Accessories</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="sport"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Sunglasses</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Sunglasses</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="sunglasses"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Tablets</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Tablets</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="tablet"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Tops</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Tops</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="tops"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Vehicle</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Vehicle</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="vehicle"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Womens-Bags</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Womens-Bags</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="bags"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Womens-Dresses</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Womens-Dresses</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="dresses"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Womens-Jewellery</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Womens-Jewellery</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="jewellery"></div>
+
+        <hr class="mt-[40px]">
+
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Womens-Shoes</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Womens-Shoes</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="women_shoes"></div>
+
+        <hr class="mt-[40px]">
+        
+        <div class="mt-[100px]">
+            <div class="flex items-center gap-[16px]">
+                <span>
+                    <svg width="20" height="40" viewBox="0 0 20 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="40" rx="4" fill="#DB4444"/>
+</svg>
+
+                </span>
+                <h6 class="text-[#DB4444] text-[16px] font-semibold">Womens-Watches</h6>
+            </div>
+            <div class="flex items-center justify-between mt-[24px]">
+                <div class="flex items-center gap-[87px]">
+                    <h1 class="text-[36px] font-semibold">Womens-Watches</h1>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-[30px] mt-[50px] overflow-y-scroll" id="women_watches"></div>
+
+        <hr class="mt-[40px]">
+    </section>
+
+    <footer class="bg-[#000000] mt-[100px]">
+        <div class="flex justify-center gap-[87px] py-[80px]">
+            <div>
+                <h1 class="text-[24px] font-bold text-white">Exclusive</h1>
+                <h2 class="text-[20px] font-medium text-white mt-[24px]">Subscribe</h2>
+                <h3 class="text-[16px] font-normal text-white mt-[24px]">Get 10% off your first order</h3>
+                <input class="mt-[16px] w-[217px] h-[48px] border border-[#ccc] rounded-[4px] text-[#FAFAFA] px-[16px]" type="email" placeholder="Enter your email">
+            </div>
+            <div>
+                <h1 class="text-[20px] font-medium text-white">Support</h1>
+                <h2 class="text-[20px] font-normal text-white mt-[24px]">111 Bijoy sarani, Dhaka, <br>  DH 1515, Bangladesh.</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">exclusive@gmail.com</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">+88015-88888-9999</h2>
+            </div>
+            <div>
+                <h1 class="text-[20px] font-medium text-white">Account</h1>
+                <h2 class="text-[20px] font-normal text-white mt-[24px]">My Account</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">Login / Register</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">Cart</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">Wishlist</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">Shop</h2>
+            </div>
+            <div>
+                <h1 class="text-[20px] font-medium text-white">Quick Link</h1>
+                <h2 class="text-[20px] font-normal text-white mt-[24px]">Privacy Policy</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">Terms Of Use</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">FAQ</h2>
+                <h2 class="text-[20px] font-normal text-white mt-[16px]">Contact</h2>
+            </div>
+            <div>
+                <h1 class="text-[20px] font-medium text-white">Download App</h1>
+                <h2 class="text-[12px] font-normal text-white mt-[24px]">Save $3 with App New User Only</h2>
+                <img class="mt-[8px]" src="./images/qr.svg" alt="">
+                <img class="mt-[24px]" src="./images/webs.svg" alt="">
+            </div>
+        </div>
+
+        <hr class="border-white">
+
+        <div class="flex items-center justify-center">
+            <h6 class="text-center mt-[16px] text-[16px] font-medium text-[#FFFFFF]">Copyright Rimel 2022. All right reserved</h6>
+        </div>
+        <br>
+    </footer>
+  </body>
+  <script src="app.js"></script>
+</html>
